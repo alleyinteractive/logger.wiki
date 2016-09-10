@@ -34,18 +34,23 @@ $args = array(
 	'context' => 'My plugin name / theme name / general feature',
 	'include_stack_trace' => false,
 );
+
 AI_Logger::instance()->insert( $key, $message, $args );
 ```
 
 Capture an error and log the error message
 ```php
 try {
+
 	do_something_dangerous();
+
 } catch ( Exception $e ) {
+
 	AI_Logger::instance()->insert(
 		'Dangerous Function Failed',
 		$e->getMessage(),
 	);
+
 }
 ```
 
