@@ -16,11 +16,12 @@ This plugin provides a globally accessible class called `AI_Logger` that you can
 
 `$args`
 >Array. _(Optional)_
+>
 >**level** - String, 'info', 'warning', 'error', 'critical'. Default is 'error'.
 >
 >**context** - String, This value helps to organize your logs into logical areas. For example, if you assign a context of your theme name to any theme code, you'll be able to filter down to log entries in that context.
 >
->***include_stack_trace** - Boolean, Whether or not to append the full stack trace to the log entry. Default is true.
+>**include_stack_trace** - Boolean, Whether or not to append the full stack trace to the log entry. Default is true.
 
 ### Example
 
