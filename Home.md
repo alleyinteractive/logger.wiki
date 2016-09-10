@@ -23,7 +23,7 @@ This plugin provides a globally accessible class called `AI_Logger` that you can
 >
 >**include_stack_trace** - Boolean, Whether or not to append the full stack trace to the log entry. Default is true.
 
-### Example
+### Examples
 
 Insert a general info message to the log. Typically used to confirm a successful action or response.
 ```php
