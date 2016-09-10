@@ -24,23 +24,24 @@ This plugin provides a globally accessible class called `AI_Logger` that you can
 
 Insert a general info message to the log. Typically used to confirm a successful action or response.
 ```php
-	$key = 'This is a unique log title';
-	$message = 'This can be an exception message, API response, wp-cron results, WP_Error message, etc';
-	$args = array(
-		'level' => 'info',
-		'context' => 'My plugin name / theme name / general feature',
-		'include_stack_trace' => false,
-	);
-	AI_Logger::instance()->insert( $key, $message, $args );
+$key = 'This is a unique log title';
+$message = 'This can be an exception message, API response, wp-cron results, WP_Error message, etc';
+$args = array(
+	'level' => 'info',
+	'context' => 'My plugin name / theme name / general feature',
+	'include_stack_trace' => false,
+);
+AI_Logger::instance()->insert( $key, $message, $args );
 ```
 
 Capture an error and log the error message
-
-	try {
-		do_something_dangerous();
-	} catch ( Exception $e ) {
-		AI_Logger::instance()->insert(
-			'Dangerous Function Failed',
-			$e->getMessage(),
-		);
-	}
+```php
+try {
+	do_something_dangerous();
+} catch ( Exception $e ) {
+	AI_Logger::instance()->insert(
+		'Dangerous Function Failed',
+		$e->getMessage(),
+	);
+}
+```
