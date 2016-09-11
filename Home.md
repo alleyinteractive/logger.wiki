@@ -64,7 +64,7 @@ A new admin menu labeled *Logs* will be available just after the Settings menu.
 
 ## Throttling
 
-In order to prevent multiple log entries from being written to the database (especially on high volume sites), each **unique** log entry is limited to **one per 15 minutes**. A log entry is considered unique if it has the same `$key` and `$args['context']`.
+In order to prevent multiple log entries from being written to the database (especially on high volume sites), each **unique** log entry is limited to **one per 15 minutes**. A log entry is considered unique if it has the same `$key` (Title) and `$args['context']`.
 
 The exception to this rule is if `WP_DEBUG` is set to `true`, in which case, every log entry will be recorded and throttling is disabled.
 
