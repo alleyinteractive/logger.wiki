@@ -1,12 +1,10 @@
 # AI Logger
 
-This plugin provides a globally accessible class called `AI_Logger` that you can call from within your code to log exceptions, messages, responses, etc.
+This plugin provides an action hook called `ai_logger_insert` that you can call from within your code to log exceptions, messages, responses, etc.
 
 ## Usage
 
-`AI_Logger` is a singleton class and currently has one method named `insert()`. There is also a simpler template tag syntax that is globally accessible (for lazy developers like myself) called `ai_logger_insert()`
-
-The `insert()` method and `ai_logger_insert()` accept the following parameters:
+The `ai_logger_insert` action hook accepts the following parameters:
 
 ### Parameters
 
@@ -37,7 +35,7 @@ $args = array(
 	'include_stack_trace' => false,
 );
 
-AI_Logger::instance()->insert( $key, $message, $args );
+do_action( 'ai_logger_insert', $key, $message, $args );
 ```
 
 Capture an error and log the error message
@@ -48,11 +46,7 @@ try {
 
 } catch ( Exception $e ) {
 
-	ai_logger_insert(
-		'Dangerous Function Failed',
-		$e->getMessage(),
-	);
-
+	do_action( 'ai_logger_insert', 'Dangerous Function Failed', $e->getMessage() );
 }
 ```
 
