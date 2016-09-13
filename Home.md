@@ -4,7 +4,9 @@ This plugin provides a globally accessible class called `AI_Logger` that you can
 
 ## Usage
 
-`AI_Logger` is a singleton class and currently has one method named `insert()`. The `insert()` method accepts the following parameters:
+`AI_Logger` is a singleton class and currently has one method named `insert()`. There is also a simpler template tag syntax that is globally accessible (for lazy developers like myself) called `ai_logger_insert()`
+
+The `insert()` method and `ai_logger_insert()` accept the following parameters:
 
 ### Parameters
 
@@ -46,7 +48,7 @@ try {
 
 } catch ( Exception $e ) {
 
-	AI_Logger::instance()->insert(
+	ai_logger_insert(
 		'Dangerous Function Failed',
 		$e->getMessage(),
 	);
