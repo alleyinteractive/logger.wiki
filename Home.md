@@ -18,6 +18,7 @@ The `ai_logger_insert` action hook accepts the following parameters:
 >Array. _(Optional)_
 >
 >**level** - String, 'info', 'warning', 'error', 'critical'. Default is 'error'.
+> * **NOTE: Log entries with a level of `info` will only be written to the database if `WP_DEBUG` is `true`**
 >
 >**context** - String, This value helps to organize your logs into logical areas. For example, if you assign a context of your theme name to any theme code, you'll be able to filter down to log entries in that context.
 >
