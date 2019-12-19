@@ -76,3 +76,9 @@ Log entries with a level of `info` will only be written to the database if `WP_D
 
 `ai_logger_allow_production_info_logs`
 > Boolean. Whether or not to allow info level log entries in a production environment. Default is false.
+
+`ai_logger_garbage_collector_enabled`
+> Boolean. Flag to enable the Garbage Collector which will delete logs after a set number of days. Default is false.
+
+`ai_logger_garbage_collector_max_age`
+> Integer. The number of days to keep logs for.
