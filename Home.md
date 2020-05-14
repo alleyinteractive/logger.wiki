@@ -64,21 +64,13 @@ A new admin menu labeled *Logs* will be available just after the Settings menu.
 In order to prevent multiple log entries from being written to the database (especially on high volume sites), each **unique** log entry is limited to **one per 15 minutes**. A log entry is considered unique if it has the same `$key` (Title) and `$args['context']`.
 
 The exception to this rule is if `WP_DEBUG` is set to `true`, in which case, every log entry will be recorded and throttling is disabled.
+ 
 
 ## Info Log Entries
 
 Log entries with a level of `info` will only be written to the database if `WP_DEBUG` is `true`
 
-## Filters
-
-`ai_logger_throttle_limit`
->Integer. The number of seconds until a duplicate log entry is allowed to be written to the database. Default is 15 minutes.
-
-`ai_logger_allow_production_info_logs`
-> Boolean. Whether or not to allow info level log entries in a production environment. Default is false.
-
-`ai_logger_garbage_collector_enabled`
-> Boolean. Flag to enable the Garbage Collector which will delete logs after a set number of days. Default is false.
+true.
 
 `ai_logger_garbage_collector_max_age`
 > Integer. The number of days to keep logs for.
