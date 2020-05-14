@@ -1,4 +1,8 @@
-Logs that are handled with the Post Handler will be stored in a `ai_log` post type. You can view the log details by editing a log entry:
+Currently the logs are stored as a custom post type named `ai_log` and are accessible by the `Administrator` role (more specifically, access is limited to user with the `update_core` capability).
+
+A new admin menu labeled *Logs* will be available just after the Settings menu.
+
+![](http://i.imgur.com/L0WILUW.png)
 
 <img width="1018" alt="Screen Shot 2020-05-14 at 4 13 47 PM" src="https://user-images.githubusercontent.com/346399/81981285-197bd880-95fe-11ea-8645-1bb0fa3569a8.png">
 
