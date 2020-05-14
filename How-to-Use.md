@@ -17,6 +17,9 @@ $post_logger = new Logger( 'Example', [ new Post_Handler( Logger::DEBUG, true ) 
 // Send a log message.
 $post_logger->info( 'Test message' );
 $post_logger->error( 'Oh no, an error!', [ 'user_id' => 1234 ] );
+
+// Or you could use the logger instance the plugin already has setup!
+ai_logger()->error( 'This is an error message.' );
 ```
 
 ## Logging to Post Meta
