@@ -9,6 +9,16 @@ Send a log to a WordPress Log Post Type to be viewed globally across the WordPre
 
 - [`AI_Logger\Handler\Post_Handler`](https://github.com/alleyinteractive/logger/blob/develop/inc/handler/class-post-handler.php)
 
+### Throttling
+
+In order to prevent multiple log entries from being written to the database (especially on high volume sites), each **unique** log entry is limited to **one per 15 minutes**. A log entry is considered unique if it has the same `$key` (Title) and `$args['context']`.
+
+The exception to this rule is if `WP_DEBUG` is set to `true`, in which case, every log entry will be recorded and throttling is disabled.
+
+### Info Log Entries
+
+Log entries with a level of `info` will only be written to the database if `WP_DEBUG` is `true`
+
 ## Post / Term Handlers
 The plugin includes Monolog Handlers for logging directly to a Post's or Term's meta. By logging to a object's meta, you can drill down into specific events that relate to the object very quickly. Both handlers require the additional `$object_id` and optional `$log_key` parameters on the handler's constructor.
 
