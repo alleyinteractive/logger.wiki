@@ -9,3 +9,15 @@ The plugin includes Monolog Handlers for logging directly to a Post's or Term's 
 
 - [`AI_Logger\Handler\Post_Meta_Handler`](https://github.com/alleyinteractive/logger/blob/develop/inc/handler/class-post-meta-handler.php)
 - [`AI_Logger\Handler\Term_Handler`](https://github.com/alleyinteractive/logger/blob/develop/inc/handler/class-term-meta-handler.php)
+
+## CLI Handler
+
+Pipe the log record directly to the WP-CLI output.
+
+- [`AI_Logger\Handler\CLI_Handler`](https://github.com/alleyinteractive/logger/blob/develop/inc/handler/class-cli-handler.php_)
+
+## Exception Handler
+
+Forward the log to a catchable exception `AI_Logger\Handler\Handler_Exception`. Only emergency, alert, and critical events will thrown an exception.
+
+- [`AI_Logger\Handler\Exception_Handler`](https://github.com/alleyinteractive/logger/blob/develop/inc/handler/class-exception-handler.php)
