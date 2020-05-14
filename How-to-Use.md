@@ -11,15 +11,14 @@ You can use Monolog to send records to various [Handlers](Log-Handlers).
 use Monolog\Logger;
 use AI_Logger\Handler\Post_Handler;
 
-// Register the logger.
-$post_logger = new Logger( 'Example', [ new Post_Handler( Logger::DEBUG, true ) ] );
+// Use the logger instance the plugin already has setup!
+ai_logger()->error( 'This is an error message.' ); // Returns Monolog\Logger.
+ai_logger()->info( 'This is an error message.', [ 'hello' => 'world' ); // Returns Monolog\Logger.
 
-// Send a log message.
+// Roll your own logger instance.
+$post_logger = new Logger( 'Example', [ new Post_Handler( Logger::DEBUG, true ) ] );
 $post_logger->info( 'Test message' );
 $post_logger->error( 'Oh no, an error!', [ 'user_id' => 1234 ] );
-
-// Or you could use the logger instance the plugin already has setup!
-ai_logger()->error( 'This is an error message.' );
 ```
 
 ## Logging to Post Meta
