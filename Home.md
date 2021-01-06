@@ -3,7 +3,6 @@ Welcome! Logger is a [Monolog](https://github.com/Seldaek/monolog/) based plugin
 ## Quick Example
 
 ```php
-<?php
 ai_logger()->error( 'Example error log.', [ 'user_id' => 1234 ] );
 ```
 
