@@ -7,6 +7,7 @@ add_filter( 'ai_logger_enable_js_logging', '__return_true' );
 
 ## Usage
 ```js
+window.aiLogger = window.aiLogger || [];
 window.aiLogger.push(['log message', { argumentsToInclude: 'value' }]);
 ```
 
