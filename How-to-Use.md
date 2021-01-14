@@ -7,7 +7,6 @@ You can use Monolog to send records to various [Handlers](Log-Handlers).
 
 ## Logging to the Log Post Type
 ```php
-<?php
 use Monolog\Logger;
 use AI_Logger\Handler\Post_Handler;
 
@@ -22,8 +21,14 @@ $post_logger->error( 'Oh no, an error!', [ 'user_id' => 1234 ] );
 ```
 
 ## Logging to Post Meta
+
 ```php
-<?php
+ai_logger()->to_post( 'key', $object_id )->info( 'My info message.' );
+```
+
+You can also register the handlers directly.
+
+```php
 use Monolog\Logger;
 use AI_Logger\Handler\Post_Meta_Handler;
 
@@ -34,6 +39,15 @@ $post_logger = new Logger( 'Example', [ new Post_Meta_Handler( Logger::DEBUG, tr
 $post_logger->info( 'Test message' );
 $post_logger->error( 'Oh no, an error!', [ 'user_id' => 1234 ] );
 ```
+
+## Logging to Term Meta
+
+```php
+ai_logger()->to_term( 'key', $term_id ))->info( 'My info message.' );
+```
+
+You can also use the `AI_Logger\Handler\Term_Meta_Handler` class as a Monolog Handler, too.
+
 # WordPress Hook
 The `ai_logger_insert` action hook accepts the following parameters:
 
