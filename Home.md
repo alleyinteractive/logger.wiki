@@ -1,4 +1,4 @@
-Welcome! Logger is a [Monolog](https://github.com/Seldaek/monolog/) based plugin to provide easy-to-use ways to log from WordPress.
+Welcome! Logger is a [Monolog](https://github.com/Seldaek/monolog/) based plugin to provide easy-to-use ways to log from WordPress. The `AI_Logger\AI_Logger` class implements PSR-3 compliant `Psr\Log\LoggerInterface` interface and acts as a proxy to Monolog underneath.
 
 ## Quick Example
 
