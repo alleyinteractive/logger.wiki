@@ -36,3 +36,27 @@ Pipe the log record directly to the WP-CLI output.
 Forward the log to a catchable exception `AI_Logger\Handler\Handler_Exception`. Only emergency, alert, and critical events will thrown an exception.
 
 - [`AI_Logger\Handler\Exception_Handler`](https://github.com/alleyinteractive/logger/blob/develop/inc/handler/class-exception-handler.php)
+
+## Examples
+
+### Logging to a Specific Post
+
+Logs will be appended to a post's meta for review.
+
+```php
+ai_logger_to_post( $post_id, 'meta-key' )->info( 'This will log to the <meta-key> for a specific post.' );
+```
+
+### Logging to a Specific Term
+
+Logs will be appended to a term's meta for review.
+
+```php
+ai_logger_to_term( $term_id, 'meta-key' )->info( 'This will log to the <meta-key> for a specific term.' );
+```
+
+### Logging to Query Monitor
+
+```php
+ai_logger_to_qm()->info( 'This will show up in Query Monitor!' );
+```
