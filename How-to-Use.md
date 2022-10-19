@@ -43,7 +43,7 @@ $post_logger->error( 'Oh no, an error!', [ 'user_id' => 1234 ] );
 ## Logging to Term Meta
 
 ```php
-ai_logger()->to_term( 'key', $term_id ))->info( 'My info message.' );
+ai_logger()->to_term( 'key', $term_id )->info( 'My info message.' );
 ```
 
 You can also use the `AI_Logger\Handler\Term_Meta_Handler` class as a Monolog Handler, too.
