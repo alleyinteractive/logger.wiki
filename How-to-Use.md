@@ -12,7 +12,7 @@ use AI_Logger\Handler\Post_Handler;
 
 // Use the logger instance the plugin already has setup!
 ai_logger()->error( 'This is an error message.' );
-ai_logger()->info( 'This is an error message.', [ 'hello' => 'world' );
+ai_logger()->info( 'This is an error message.', [ 'hello' => 'world' ] );
 
 // Roll your own logger instance.
 $post_logger = new Logger( 'Example', [ new Post_Handler( Logger::DEBUG, true ) ] );
